@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071214"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3FE6CF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3FE6CF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3FE6CF" opacity="0.10"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .neon { fill:#8FFFF0; stroke:#3FE6CF; }
+      .pulse { animation: p 4s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity:1 } 50% { opacity:.72 } }
+      .name { font: 700 64px 'Segoe UI', Helvetica, Arial, sans-serif; fill:#F0F6FC; letter-spacing:1px; }
+      .tag  { font: 400 26px 'Segoe UI', Helvetica, Arial, sans-serif; fill:#7EE8DA; }
+      .meta { font: 400 19px Consolas, 'Courier New', monospace; fill:#8B949E; letter-spacing:1px; }
+      .ks   { font: 700 84px Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#dots)"/>
+  <circle cx="200" cy="150" r="170" fill="url(#halo)"/>
+  <g class="pulse" filter="url(#glow)">
+    <path d="M150 92 L150 58 L172 76 L200 46 L228 76 L250 58 L250 92 Z" fill="none" stroke="#3FE6CF" stroke-width="6" stroke-linejoin="round"/>
+    <text x="200" y="196" text-anchor="middle" class="ks neon" stroke-width="1.5">{KS}</text>
+  </g>
+  <line x1="380" y1="70" x2="380" y2="230" stroke="#3FE6CF" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="430" y="128" class="name">Serhii Korol</text>
+  <text x="432" y="178" class="tag">I find gaps in everyday apps — and fill them.</text>
+  <text x="433" y="226" class="meta">UKRAINE  ·  ANDROID  ·  DATA TOOLS  ·  VS CODE</text>
+</svg>
